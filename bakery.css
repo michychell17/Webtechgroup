@@ -991,9 +991,7 @@ nav a:hover {
     }
 }
 
-<section id="christmas" class="seasonal-section">
-  <div class="flavor-collection">
-  .seasonal-section .container {
+.seasonal-section .container {
     width: 100%;
     max-width: 1000px;
     margin: 0 auto;
