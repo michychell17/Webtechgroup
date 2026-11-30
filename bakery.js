@@ -224,3 +224,20 @@ if (calendarDays) {
     });
     displayCalendar();
 }
+function changeDessertPhoto(button, direction) {
+  const slider = button.closest(".dessert-photo-slider");
+
+  const photos = slider.dataset.photos
+    .split(",")
+    .map(photo => photo.trim());
+
+  const image = slider.querySelector("img");
+
+  let index = Number(slider.dataset.index || 0);
+
+  index = (index + direction + photos.length) % photos.length;
+
+  image.src = photos[index];
+
+  slider.dataset.index = index;
+}
