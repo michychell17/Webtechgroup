@@ -116,6 +116,13 @@ if (!item || !flavor || !/^[a-z-]+$/.test(flavor)) {
 
     // 5. Add to cart saves everything in localStorage
     addButton.addEventListener("click", function () {
+        // check the quantity first. If it's not a whole number from 1 to 20, show an error and stop
+        const typed = Number(quantityInput.value);
+        if (quantityInput.value.trim() === "" || !Number.isInteger(typed) || typed < 1 || typed > 20) {
+            confirmText.textContent = "Please enter a quantity from 1 to 20.";
+            return; // stops here, so nothing gets added to the cart
+        }
+        
         const cart = JSON.parse(localStorage.getItem("cart")) || [];
 
         cart.push({
