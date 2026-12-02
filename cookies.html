@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cookies - Sweetest Slice</title>
     <link rel="stylesheet" href="bakery.css">
+    <script src="carousel.js" defer></script>
+    <script src="cart.js" defer></script> 
 </head>
 <body>
     <header>
@@ -44,36 +46,58 @@
             </div>
             <!-- No dropdown -->
                 <a href="recipes.html">Recipes</a>
+                <a href="cart.html" class="cart-icon">
+                <span id="cart-count">0</span>
+  <img src ="cart.png" alt="Shopping cart">
+</a>
         </nav>
     </header>
+    <div class="carousel">
+        <button class = "carousel-arrow carousel-prev" type="button">‹</button>
 
     <section class="flavor-grid">
-
-    <a href="customize.html?type=cookie&flavor=chocolate-chip" class="flavor-card">
+    <div class="flavor-card">
+    <a href="customize.html?type=cookie&flavor=chocolate-chip">
         <img src="chocolate-chip-cookie.jpg" alt="Chocolate Chip Cookie">
         <h3>Chocolate Chip</h3>
         <p>Soft and chewy with melty chocolate chips in every bite.</p>
     </a>
-
-    <a href="customize.html?type=cookie&flavor=oreo" class="flavor-card">
+    <button class ="AddtoCart" type="button" data-type="cookie">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
+    <a href="customize.html?type=cookie&flavor=oreo">
         <img src="oreo-cookie.jpg" alt="Oreo Cookie">
         <h3>Oreo</h3>
         <p>Loaded with cookie crumbles and a creamy cookies-and-cream center.</p>
     </a>
-
+    <button class ="AddtoCart" type="button" data-type="cookie">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
     <a href="customize.html?type=cookie&flavor=sugar" class="flavor-card">
         <img src="sugar-cookie.jpg" alt="Sugar Cookie">
         <h3>Sugar Cookie</h3>
         <p>Classic sugar cookie with a sweet, buttery flavor.</p>
     </a>
-
+    <button class ="AddtoCart" type="button" data-type="cookie">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
     <a href="customize.html?type=cookie&flavor=peanut-butter" class="flavor-card">
         <img src="peanut-butter-cookie.jpg" alt="Peanut Butter Cookie">
         <h3>Peanut Butter</h3>
         <p>Rich and nutty with a soft center and crisp edges.</p>
     </a>
-
-</section>
-
+    <button class ="AddtoCart" type="button" data-type="cookie">
+        Add to Cart
+    </button>
+    </div>
+    </section>
+    <button class="carousel-arrow carousel-next" type="button">›</button>
+</div>
 </body>
 </html>

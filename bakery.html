@@ -7,6 +7,9 @@
     <link rel="stylesheet" href="bakery.css">
     <script src="bakery.js" defer></script>
     <script src="text-size.js" defer></script>
+    <script src="cart.js" defer></script>
+
+    
 </head>
 <body>
     <header>
@@ -48,8 +51,11 @@
     </div>
 
     <!-- Opens RECIPES page -->
-        <a href="recipes.html">Recipes</a>
-
+<a href="recipes.html">Recipes</a>
+<a href="cart.html" class="cart-icon">
+  <img src ="cart.png" alt="Shopping cart">
+  <span id="cart-count">0</span>
+</a>
 </nav>
 </header>
 
@@ -88,7 +94,7 @@
 
             <button class="arrow next" type="button">›</button>
         </div>
-
+           
         <a href="cakes.html" class="category-button cakes-button">
             Cakes
         </a>
@@ -302,7 +308,10 @@
 
         <h3>Vampire Cake</h3>
         <p>Chocolate cake with raspberry filling.</p>
-        <button type="button">Add to Cart</button>
+        <button class = "AddtoCart" type="button" data-type="cake">
+          Add to Cart
+        </button>
+
       </div>
 
       <!-- Witch  CUPCAKE -->
@@ -329,7 +338,9 @@
         </div>
 
         <h3>Witch Cupcake</h3>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cupcake">
+          Add to Cart
+        </button>
       </div>
 
       <!-- Ghost CAKE POP -->
@@ -356,7 +367,9 @@
         </div>
 
         <h3>Ghost Cake Pop</h3>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cakepop">
+          Add to Cart
+        </button>
       </div>
 
       <!-- Sppoky COOKIE -->
@@ -383,7 +396,9 @@
         </div>
 
         <h3>Spooky Cookies</h3>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cookie">
+          Add to Cart
+      </button>
       </div>
 
     </div>
@@ -422,7 +437,9 @@
 
         <h3>Christmas Cakes</h3>
     
-        <button type="button">Add to Cart</button>
+        <button class = "AddtoCart" type="button" data-type="cake">
+          Add to Cart
+        </button>
       </div>
 
       <!-- CHRISTMAS CUPCAKES -->
@@ -448,7 +465,9 @@
         </div>
 
         <h3>Christmas Cupcakes</h3>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cupcake">
+          Add to Cart
+        </button>
       </div>
 
       <!-- CHRISTMAS CAKE POPS -->
@@ -476,7 +495,9 @@
 
         <h3>Christmas Cake Pops</h3>
         <p>Adorable holiday-themed bite-sized treats.</p>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cakepop">
+          Add to Cart
+        </button>
       </div>
 
       <!-- CHRISTMAS COOKIES -->
@@ -504,7 +525,9 @@
 
         <h3>Christmas Cookies</h3>
         <p>Decorated sugar cookies perfect for Christmas.</p>
-        <button type="button">Add to Cart</button>
+        <button class="AddtoCart" type="button" data-type="cookie">
+          Add to Cart
+      </button>
       </div>
 
     </div>
@@ -548,7 +571,9 @@
           </div>
 
           <h3>Heart Cakes</h3>
-          <button type="button">Add to Cart</button>
+        <button class = "AddtoCart" type="button" data-type="cake">
+          Add to Cart
+        </button>
         </div>
 
         <!-- VALENTINE CUPCAKES -->
@@ -563,7 +588,7 @@
               &#10094;
             </button>
 
-            <img src=""v-day-cupcakes.jpg"
+            <img src="v-day-cupcakes.jpg"
                  alt="Valentine Cupcakes">
 
             <button type="button"
@@ -576,7 +601,9 @@
           </div>
 
           <h3>Love Cupcakes</h3>
-          <button type="button">Add to Cart</button>
+         <button class="AddtoCart" type="button" data-type="cupcake">
+          Add to Cart
+        </button>
         </div>
 
         <!-- VALENTINE CAKE POPS -->
@@ -604,7 +631,9 @@
           </div>
 
           <h3>Valentine Cake Pops</h3>
-          <button type="button">Add to Cart</button>
+          <button class="AddtoCart" type="button" data-type="cakepop">
+          Add to Cart
+        </button>
         </div>
 
         <!-- VALENTINE COOKIES -->
@@ -632,7 +661,9 @@
           </div>
 
           <h3>Sweetheart Cookies</h3>
-          <button type="button">Add to Cart</button>
+          <button class="AddtoCart" type="button" data-type="cookie">
+          Add to Cart
+      </button>
         </div>
 
       </div> 
@@ -688,7 +719,9 @@
           </div>
 
           <h3>Mother's Day Cakes</h3>
-          <button type="button">Add to Cart</button>
+          <button class = "AddtoCart" type="button" data-type="cake">
+          Add to Cart
+        </button>
         </div>
 
         <!-- MOTHER'S DAY CUPCAKES -->
@@ -716,7 +749,9 @@
   </div>
 
   <h3>Floral Cupcakes</h3>
-  <button type="button">Add to Cart</button>
+  <button class="AddtoCart" type="button" data-type="cupcake">
+          Add to Cart
+      </button>
 </div>
         <!-- MOTHER'S DAY CAKE POPS -->
 <div class="dessert-card">
@@ -741,7 +776,9 @@
   </div>
 
   <h3>Blooming Cake Pops</h3>
-  <button type="button">Add to Cart</button>
+  <button class="AddtoCart" type="button" data-type="cakepop">
+          Add to Cart
+        </button>
 </div>
 <!-- MOTHER'S DAY COOKIES -->
 <div class="dessert-card">
@@ -765,7 +802,9 @@
 
   </div>
             <h3>Made for Mom Cookies</h3>
-          <button type="button">Add to Cart</button>
+          <button class="AddtoCart" type="button" data-type="cookie">
+          Add to Cart
+      </button>
         </div>
 
       </div> <!-- Closes dessert-list -->

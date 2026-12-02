@@ -357,16 +357,18 @@ nav a:hover {
 /* FLAVOR CARDS (cakes, cupcakes, cookies, cake pops pages) */
 .flavor-grid {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
     gap: 20px;
     max-width: 1000px;
     margin: 30px auto;
     padding: 0 20px;
+    overflow-x: auto;
 }
 
 .flavor-card {
     width: 220px;
+    flex-shrink: 0;
     background-color: #fde4ea;
     border-radius: 18px;
     padding: 15px;
@@ -392,7 +394,19 @@ nav a:hover {
     line-height: 1.4;
     margin: 8px 0 0;
 }
+.flavor-card a {
+    text-decoration: none;
+    color: inherit;
+}
+.AddtoCart{background-color: pink;
+    color: black;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-top: auto;
+    cursor: pointer;
 
+}
 .flavor-card:hover {
     transform: translateY(-5px);
 }
@@ -484,8 +498,11 @@ nav a:hover {
 /* Turns the card grid into one single row that scrolls sideways
    instead of wrapping onto new lines */
 .carousel .flavor-grid {
+    display: flex;
+    flex-direction: row;
     flex-wrap: nowrap;
     justify-content: flex-start;
+    gap: 20px;
     overflow-x: auto;              /* allows sideways scrolling */
     scroll-snap-type: x mandatory; /* cards snap into place when sliding */
     scrollbar-width: none;         /* hides the scrollbar in Firefox */
@@ -997,4 +1014,37 @@ nav a:hover {
     margin: 0 auto;
     padding: 20px;
     box-sizing: border-box;
+}
+.cart-icon{
+    background: none;
+    border: none;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-left: 15px;
+}
+.cart-icon img {
+    width: 35px;
+    height: 35px;
+}
+.cart-page {
+    background-color: #f5b8cc;
+}
+
+.cart-page h1 {
+    text-align: center;
+    color: #80334d;
+}
+
+.cart-summary {
+    background-color: #fff0f5;
+    width: 350px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    color: #80334d;
+}
+
+.cart-summary a {
+    color: #80334d;
 }
