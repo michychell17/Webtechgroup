@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cake Pops - Sweetest Slice</title>
     <link rel="stylesheet" href="bakery.css">
+    <script src="carousel.js" defer></script>
+    <script src="cart.js" defer></script> 
 </head>
 <body>
     <header>
@@ -44,36 +46,57 @@
             </div>
             <!-- No dropdown -->
                 <a href="recipes.html">Recipes</a>
+                <a href="cart.html" class="cart-icon">
+                <span id="cart-count">0</span>
+  <img src ="cart.png" alt="Shopping cart">
+</a>
         </nav>
     </header>
-
+    <div class="carousel">
+        <button class = "carousel-arrow carousel-prev" type="button">‹</button>
    <section class="flavor-grid">
-
-    <a href="customize.html?type=cakepop&flavor=vanilla" class="flavor-card">
+    <div class="flavor-card">
+    <a href="customize.html?type=cakepop&flavor=vanilla" >
         <img src="vanilla-cakepop.jpg" alt="Vanilla Cake Pop">
         <h3>Vanilla</h3>
         <p>Soft vanilla cake dipped in smooth white chocolate and sprinkles.</p>
     </a>
-
-    <a href="customize.html?type=cakepop&flavor=chocolate" class="flavor-card">
+    <button class ="AddtoCart" type="button" data-type="cakepop">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
+    <a href="customize.html?type=cakepop&flavor=chocolate">
         <img src="chocolate-cakepop.jpg" alt="Chocolate Cake Pop">
         <h3>Chocolate</h3>
         <p>Rich chocolate cake coated in a shiny chocolate shell.</p>
     </a>
-
-    <a href="customize.html?type=cakepop&flavor=red-velvet" class="flavor-card">
+    <button class ="AddtoCart" type="button" data-type="cakepop">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
+    <a href="customize.html?type=cakepop&flavor=red-velvet">
         <img src="red-velvet-cakepop.jpg" alt="Red Velvet Cake Pop">
         <h3>Red Velvet</h3>
         <p>Red velvet cake mixed with cream cheese frosting and dipped in white chocolate.</p>
     </a>
-
-    <a href="customize.html?type=cakepop&flavor=strawberry" class="flavor-card">
+    <button class ="AddtoCart" type="button" data-type="cakepop">
+        Add to Cart
+    </button>
+    </div>
+    <div class="flavor-card">
+    <a href="customize.html?type=cakepop&flavor=strawberry">
         <img src="strawberry-cakepop.jpg" alt="Strawberry Cake Pop">
         <h3>Strawberry</h3>
         <p>Sweet strawberry cake with a pink candy coating.</p>
     </a>
-
-</section>
-
+    <button class ="AddtoCart" type="button"data-type="cakepop">
+        Add to Cart
+    </button>
+    </div>
+    </section>
+    <button class="carousel-arrow carousel-next" type="button">›</button>
+</div>
 </body>
 </html>
