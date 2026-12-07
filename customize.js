@@ -80,7 +80,7 @@ if (!item || !flavor || !/^[a-z-]+$/.test(flavor)) {
 
     // The image files are now inside subfolder images/Menu Flavors.
     // The filename follws flavor-type.jpg, for example: chocolate-cake.jpg.
-    image.src = "images/Menu Flavors/" + flavor + "-" + type + ".jpg";
+    image.src = "./images/Menu Flavors/" + flavor + "-" + type + ".jpg";
 
     // fill in the size dropdown
     item.sizes.forEach(function (size, index) {
