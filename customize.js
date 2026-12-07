@@ -78,8 +78,9 @@ if (!item || !flavor || !/^[a-z-]+$/.test(flavor)) {
     title.textContent = flavorName + " " + item.name;
     image.alt = flavorName + " " + item.name;
 
-    // image filenames follow flavor-type.jpg, like chocolate-cake.jpg
-    image.src = flavor + "-" + type + ".jpg";
+    // The image files are now inside subfolder images/Menu Flavors.
+    // The filename follws flavor-type.jpg, for example: chocolate-cake.jpg.
+    image.src = "images/Menu Flavors/" + flavor + "-" + type + ".jpg";
 
     // fill in the size dropdown
     item.sizes.forEach(function (size, index) {
