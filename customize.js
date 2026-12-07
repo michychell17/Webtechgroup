@@ -122,7 +122,7 @@ if (!item || !flavor || !/^[a-z-]+$/.test(flavor)) {
             confirmText.textContent = "Please enter a quantity from 1 to 20.";
             return; // stops here, so nothing gets added to the cart
         }
-        
+
         const cart = JSON.parse(localStorage.getItem("cart")) || [];
 
         cart.push({
@@ -137,6 +137,11 @@ if (!item || !flavor || !/^[a-z-]+$/.test(flavor)) {
         });
 
         localStorage.setItem("cart", JSON.stringify(cart));
-        confirmText.textContent = "Added to your cart!";
+
+// also update the count and total that the cart page reads
+localStorage.setItem("count", (Number(localStorage.getItem("count")) || 0) + getQuantity());
+localStorage.setItem("total", (Number(localStorage.getItem("total")) || 0) + getUnitPrice() * getQuantity());
+
+confirmText.textContent = "Added to your cart!";
     });
 }

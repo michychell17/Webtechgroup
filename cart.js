@@ -1,4 +1,3 @@
-
 // Prices for each dessert category
 const prices = {
     cake: 30.00,
@@ -27,7 +26,12 @@ const buttons = document.querySelectorAll(".AddtoCart");
 buttons.forEach(button => {
     button.addEventListener("click", () => {
 
-        const category = button.dataset.category;
+        const category = button.dataset.type;
+
+        // NEW: if the category isn't in the price list, don't add a broken price
+        if (prices[category] === undefined) {
+            return;
+        }
 
         count++;
         total += prices[category];
@@ -47,3 +51,18 @@ buttons.forEach(button => {
         }
     });
 });
+
+// new by Samantha M.-: Clear Cart button (only exists on cart.html)
+const clearButton = document.getElementById("clear-cart");
+
+if (clearButton) {
+    clearButton.addEventListener("click", function () {
+        count = 0;
+        total = 0;
+        localStorage.setItem("count", 0);
+        localStorage.setItem("total", 0);
+
+        if (cartCounter) cartCounter.textContent = 0;
+        if (cartTotal) cartTotal.textContent = "0.00";
+    });
+}
